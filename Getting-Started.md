@@ -1,0 +1,39 @@
+# Getting started
+
+## Requirements
+
+- **Herdr desktop app**, on macOS for the full set.
+- **Google Chrome**, for the Preview panel and for Mermaid diagrams.
+- **Claude Code CLI** (`claude`), for Extensions and for the Timeline's transcripts.
+- **Obsidian**, optional, for the vault and to-do panels.
+- **MesloLGM Nerd Font Mono**, optional. Without it, the layout uses the system monospace font.
+
+## Install
+
+Copy the layout and the mods into Herdr's folder from the repository:
+
+```sh
+cp layouts/Polaris.json ~/.config/herdr-app/layouts/
+cp -R mods/* ~/.config/herdr-app/mods/
+```
+
+If a name is already taken in your Herdr folder, rename the new file or folder, and update the mod names in the layout to match. Then check each mod:
+
+```sh
+herdr-app check ~/.config/herdr-app/mods/explorer
+```
+
+Switch to the Polaris layout in Herdr.
+
+## Remove
+
+Delete the copied files. Your own layout stays as it was.
+
+## Look
+
+The **Look** choice in the footer switches the panels between Solid and Glass, from 0 to 100 percent opacity. The default is Glass 50%.
+
+## Paths you may want to change
+
+- **Vault:** `~/Documents/Obsidian`. Change `VAULT_RELATIVE` in `mods/obsidian-vault/setup.js`.
+- **To-do:** `~/Documents/Obsidian/TODO`. Change `TODO_RELATIVE` in `mods/todo-vault/todo-core.js`.
