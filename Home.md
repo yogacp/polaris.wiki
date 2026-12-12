@@ -4,6 +4,8 @@ Polaris is a night-sky glass layout and a set of mods for [Herdr](https://github
 
 This wiki is the user guide. For the code and each mod's technical details, see the [repository](https://github.com/yogacp/polaris) and each mod's `RECIPE.md`.
 
+<img src="https://raw.githubusercontent.com/yogacp/polaris/main/layouts/Polaris.png" alt="Polaris layout">
+
 ## Contents
 
 1. [Getting started](Getting-Started)

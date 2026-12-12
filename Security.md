@@ -6,12 +6,12 @@ Polaris runs inside Herdr and uses your computer's own tools. Treat it like any 
 
 | Mod | Runs or reads | Network |
 |---|---|---|
-| `explorer` | `find`, `stat`, `test`, `cp`, `mv`, `osascript`. No shell; paths are passed as arguments. | None |
-| `obsidian-vault` | `grep` for search. Reads and writes notes in your vault. | Installs `@mermaid-js/mermaid-cli` 12.2.0 (pinned) from npm the first time a diagram is drawn |
+| `polaris-explorer` | `find`, `stat`, `test`, `cp`, `mv`, `osascript`. No shell; paths are passed as arguments. | None |
+| `polaris-obsidian-vault` | `grep` for search. Reads and writes notes in your vault. | Installs `@mermaid-js/mermaid-cli` 12.2.0 (pinned) from npm the first time a diagram is drawn |
 | `polaris-extensions` | The `claude` CLI. Reads marketplace sources you add. | Only `https://` marketplace URLs, through the `claude` CLI |
 | `polaris-preview` | Starts Chrome with a debugging port on `127.0.0.1` and talks only to that address. | Local only. It accepts only `localhost`, `127.0.0.1`, or `[::1]` addresses |
 | `polaris-timeline` | Reads Claude Code transcript files. | None |
-| `todo-vault`, `obsidian-vault` (views) | Reads and writes the to-do and note files in the vault. | None |
+| `polaris-todo-vault`, `polaris-obsidian-vault` (views) | Reads and writes the to-do and note files in the vault. | None |
 
 Polaris does not collect or send your files, notes, prompts, or usage to the authors or to any server they run. There is no Polaris server.
 

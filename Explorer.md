@@ -1,5 +1,7 @@
 # Explorer
 
+<img src="https://raw.githubusercontent.com/yogacp/polaris/main/mods/polaris-explorer/preview.png" alt="polaris-explorer preview">
+
 Browse the folder of the space you are in. Drag a file or folder into an agent's chat to paste its path.
 
 ## Using it

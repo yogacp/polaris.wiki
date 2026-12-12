@@ -20,7 +20,7 @@ cp -R mods/* ~/.config/herdr-app/mods/
 If a name is already taken in your Herdr folder, rename the new file or folder, and update the mod names in the layout to match. Then check each mod:
 
 ```sh
-herdr-app check ~/.config/herdr-app/mods/explorer
+herdr-app check ~/.config/herdr-app/mods/polaris-explorer
 ```
 
 Switch to the Polaris layout in Herdr.
@@ -35,5 +35,5 @@ The **Look** choice in the footer switches the panels between Solid and Glass, f
 
 ## Paths you may want to change
 
-- **Vault:** `~/Documents/Obsidian`. Change `VAULT_RELATIVE` in `mods/obsidian-vault/setup.js`.
-- **To-do:** `~/Documents/Obsidian/TODO`. Change `TODO_RELATIVE` in `mods/todo-vault/todo-core.js`.
+- **Vault:** `~/Documents/Obsidian`. Change `VAULT_RELATIVE` in `mods/polaris-obsidian-vault/setup.js`.
+- **To-do:** `~/Documents/Obsidian/TODO`. Change `TODO_RELATIVE` in `mods/polaris-todo-vault/todo-core.js`.
