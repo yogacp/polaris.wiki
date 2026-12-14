@@ -31,7 +31,13 @@ Delete the copied files. Your own layout stays as it was.
 
 ## Look
 
-The **Look** choice in the footer switches the panels between Solid and Glass, from 0 to 100 percent opacity. The default is Glass 50%.
+Open **Appearance** in the footer to change the look:
+
+- **Glass**: 0, 25, 50, 75 or 100 percent. The default is 50%.
+- **Background**: Clear, Midnight, Void, Aurora, Nebula or Dusk. Clear keeps the wallpaper.
+- **Wallpaper**: a shipped picture, None, or **Add picture** to copy your own PNG, JPEG, GIF or WebP into the backgrounds folder.
+- **Focus ring**: on or off.
+- **Presets**: save the current choice under a name and switch back to it later. The Polaris preset is the default.
 
 ## Paths you may want to change
 

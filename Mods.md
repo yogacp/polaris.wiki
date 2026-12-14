@@ -18,7 +18,7 @@
 | `polaris-extensions` | Claude Code plugins, marketplaces, MCP servers, and skills. |
 | `polaris-preview` | A live web page (your dev server) in a headless Chrome, beside the agents. |
 | `polaris-tabs` | The tab strip and the panel buttons. |
-| `polaris-chrome` | The sidebar brand and footer, with the Look choice. |
+| `polaris-chrome` | The sidebar brand and footer, with the Appearance dialog. |
 | `polaris-status` | The status bar at the bottom. |
 | `preview-screen` | Holds the frames for `polaris-preview`. It shows nothing. |
 
