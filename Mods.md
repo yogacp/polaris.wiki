@@ -20,6 +20,8 @@
 | `polaris-tabs` | The tab strip and the panel buttons. |
 | `polaris-chrome` | The sidebar brand and footer, with the Appearance dialog. |
 | `polaris-status` | The status bar at the bottom. |
+| `polaris-bubble` | Agent notifications as a floating glass bubble, plus a system notification when Herdr is in the background. |
+| `polaris-machine-monitor-macOS` | The Machine panel: memory pressure over 3 minutes, disk space, and cache and Trash cleanup. macOS only. |
 | `preview-screen` | Holds the frames for `polaris-preview`. It shows nothing. |
 
 ## Obsidian Vault and To-do
